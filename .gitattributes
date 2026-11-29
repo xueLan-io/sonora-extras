@@ -1,0 +1,6 @@
+* text=auto
+
+*.dll binary
+*.exe binary
+*.xz binary
+*.zip binary

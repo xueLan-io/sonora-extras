@@ -1,0 +1,5 @@
+frida==17.7.3
+mutagen==1.47.0
+ncmdump-py==1.1.6
+pyinstaller==6.19.0
+standard-imghdr==3.13.0; python_version >= "3.13"

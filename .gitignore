@@ -1,0 +1,19 @@
+# Rust
+plugins/target/
+plugins/dist/
+
+# Python / PyInstaller
+qkkdecrypt/.venv/
+qkkdecrypt/build/
+qkkdecrypt/dist/
+**/__pycache__/
+*.py[cod]
+
+# Local tooling
+.mimosa/
+.vscode/
+.idea/
+
+# Release artifacts (kept outside git)
+release/
+*.zip
